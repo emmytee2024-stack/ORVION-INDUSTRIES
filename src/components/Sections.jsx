@@ -123,7 +123,7 @@ export function TrustSection() {
     <section className="trust-section">
       <div className="container trust-inner trust-inner-testimonial">
         <Reveal className="trust-heading">
-          <span className="eyebrow"><i />ORIVON INDUSTRIES</span>
+          <span className="eyebrow"><i />ORVION INDUSTRIES</span>
           <h2>A connected view of manufacturing work.</h2>
           <p>Bring engineering, planning, production, quality and business processes into one manufacturing platform.</p>
         </Reveal>
@@ -133,7 +133,7 @@ export function TrustSection() {
             One connected manufacturing platform for the workflows, records and teams that move a product from design to delivery.
           </p>
           <div className="trust-quote-attribution">
-            <span><strong>ORIVON INDUSTRIES</strong><small>Manufacturing operating system</small></span>
+            <span><strong>ORVION INDUSTRIES</strong><small>Manufacturing operating system</small></span>
           </div>
         </Reveal>
       </div>
@@ -155,7 +155,7 @@ export function WorkflowSection() {
         </div>
         <Reveal>
           <div className="workflow-map">
-            <div className="workflow-map-top"><span>THE ORIVON OPERATING MODEL</span><span>10 CONNECTED STAGES</span></div>
+            <div className="workflow-map-top"><span>THE ORVION OPERATING MODEL</span><span>10 CONNECTED STAGES</span></div>
             <div className="workflow-track">
               {workflows.map((name, index) => (
                 <div className="workflow-step" key={name}>
@@ -262,7 +262,7 @@ export function InfrastructureSection() {
             </div>
             <div className="infra-data-line"><span /> SHARED PLANNING · LOCAL OPERATIONS <span /></div>
           </div>
-          <div className="infra-visual-foot"><span>ORIVON / MULTI-ENTITY</span><span>01 — 04</span></div>
+          <div className="infra-visual-foot"><span>ORVION / MULTI-ENTITY</span><span>01 — 04</span></div>
         </Reveal>
       </div>
     </section>
@@ -297,7 +297,7 @@ export function SelfHostedSection() {
         <div className="self-hosted-intro">
           <div>
             <span className="eyebrow"><i />SELF-HOSTED</span>
-            <h2>Run ORIVON on infrastructure you control.</h2>
+            <h2>Run ORVION on infrastructure you control.</h2>
           </div>
           <div className="self-hosted-actions">
             <Link className="button button-primary" to={ROUTES.selfHosting}>Explore Self-Hosting <ArrowUpRight size={14} /></Link>
@@ -355,9 +355,9 @@ export function ApiSection() {
       <div className="container">
         <div className="api-section-intro">
           <div>
-            <span className="eyebrow"><i />ORIVON API</span>
+            <span className="eyebrow"><i />ORVION API</span>
             <h2>Connect every manufacturing workflow.</h2>
-            <p>The ORIVON API provides a unified interface for connecting manufacturing operations, business applications and external services. Every operation validates incoming data, processes dependent records and enforces the appropriate access permissions.</p>
+            <p>The ORVION API provides a unified interface for connecting manufacturing operations, business applications and external services. Every operation validates incoming data, processes dependent records and enforces the appropriate access permissions.</p>
           </div>
           <div className="api-doc-actions">
             <Link className="button button-secondary" to={ROUTES.mcpDocs}>MCP Documentation <ArrowUpRight size={14} /></Link>
@@ -420,7 +420,7 @@ export function IntegrationsSection() {
           <SectionHeading
             eyebrow="CONNECTED SYSTEMS"
             title={<>Connect the tools<br />your teams already use.</>}
-            description="ORIVON connects your manufacturing environment with the engineering, communication, financial and business applications your teams already depend on."
+            description="ORVION connects your manufacturing environment with the engineering, communication, financial and business applications your teams already depend on."
           />
         </Reveal>
         <div className="integration-directory">
@@ -449,7 +449,7 @@ export function ContactSection() {
         <Reveal className="contact-copy">
           <span className="eyebrow eyebrow-light"><i />30-DAY TRIAL · NO SALES CALL</span>
           <h2>Ship faster than your competitors can quote.</h2>
-          <p>Create your ORIVON workspace, import your manufacturing data and connect your existing tools. Choose a managed cloud environment or deploy the platform on infrastructure you control.</p>
+          <p>Create your ORVION workspace, import your manufacturing data and connect your existing tools. Choose a managed cloud environment or deploy the platform on infrastructure you control.</p>
         </Reveal>
         <Reveal className="contact-actions" delay={0.1}>
           <Link className="button button-contact" to={ROUTES.signup}>
@@ -475,13 +475,13 @@ export function Footer() {
         <div className="footer-main">
           <div className="footer-brand-block">
             <Brand />
-            <p>ORIVON INDUSTRIES</p>
+            <p>ORVION INDUSTRIES</p>
           </div>
           <div className="footer-column">
             <span>SOCIAL</span>
             <div className="footer-social-links">
               {socialLinks.map(({ label, href, Icon }) => (
-                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label} — ORIVON Industries`} title={`${label} — opens in a new tab`}>
+                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label} — ORVION Industries`} title={`${label} — opens in a new tab`}>
                   <Icon size={15} strokeWidth={1.7} aria-hidden="true" />
                 </a>
               ))}
@@ -508,7 +508,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} ORIVON INDUSTRIES. ALL RIGHTS RESERVED.</span>
+          <span>© {new Date().getFullYear()} ORVION INDUSTRIES. ALL RIGHTS RESERVED.</span>
           <span className="footer-location"><i /> System Status: Operational</span>
           <Link to={ROUTES.top}>BACK TO TOP <ArrowUpRight size={12} /></Link>
         </div>

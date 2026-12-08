@@ -2,15 +2,15 @@
 
 **Reference:** https://carbon.ms/  
 **Inspected:** 2026-12-05  
-**Status:** Reference audit complete; the approved core route scope is implemented with original ORIVON content and visuals.
+**Status:** Reference audit complete; the approved core route scope is implemented with original ORVION content and visuals.
 
-This document records the reference's visual structure and interaction patterns without transcribing its marketing copy. The latest project brief specifies **ORIVON INDUSTRIES** as the brand.
+This document records the reference's visual structure and interaction patterns without transcribing its marketing copy. The latest project brief specifies **ORVION INDUSTRIES** as the brand.
 
 ## Brand and asset constraints
 
 - The reference's brand-assets page explicitly restricts use of its marks to representing its own company. Do not copy or modify its logo or wordmark.
 - Customer marks, testimonial portrait, screenshots, illustrations, and video are also not included in this project unless separate reuse permission is established.
-- Recreate product imagery with original CSS/React dashboard compositions and an original ORIVON mark. Keep customer proof truthful; do not fabricate customer logos or testimonials.
+- Recreate product imagery with original CSS/React dashboard compositions and an original ORVION mark. Keep customer proof truthful; do not fabricate customer logos or testimonials.
 
 ## Visual system observed
 
@@ -61,10 +61,10 @@ The default view is dark. A theme control switches to a light palette. Most sect
 ## Asset inventory and content templates
 
 - The homepage loads two theme-specific looping hero-video variants and roughly twenty unique image sources, spanning the reference identity, customer marks, a testimonial portrait, product screenshots, and a compliance mark. Inline SVGs provide most interface icons.
-- The reference exposes downloadable marks, but its own brand-assets page prohibits using those marks for another identity. None of these media files are copied into ORIVON.
+- The reference exposes downloadable marks, but its own brand-assets page prohibits using those marks for another identity. None of these media files are copied into ORVION.
 - Article detail pages use a long-form reading layout with one primary heading, multiple nested headings, in-article anchor links, related-article links, author imagery, and the shared navigation/footer.
 - Comparison detail pages use a summary hero, compact proof/stat row, feature comparison table, editorial sections, and a CTA.
-- Legal and policy routes are long-form text pages and require ORIVON-approved legal content rather than transplanted source terms.
+- Legal and policy routes are long-form text pages and require ORVION-approved legal content rather than transplanted source terms.
 
 ## Interactions and responsive behavior
 
@@ -82,11 +82,11 @@ The default view is dark. A theme control switches to a light palette. Most sect
 - Other pages: brand-assets page, legal pages, role-specific career pages, and the external sales scheduler.
 - Documentation, learning tools, product sign-up, source hosting, and scheduling also link to separate external services.
 
-The public sitemap contains substantially more than the homepage: multiple marketing pages, comparison pages, a large learning/article archive, job pages, and legal pages. This implementation covers the approved core routes and leaves article archives, job details, comparison pages, and legal routes out of scope until ORIVON-approved content is available.
+The public sitemap contains substantially more than the homepage: multiple marketing pages, comparison pages, a large learning/article archive, job pages, and legal pages. This implementation covers the approved core routes and leaves article archives, job details, comparison pages, and legal routes out of scope until ORVION-approved content is available.
 
 ## Implementation guardrails
 
 - Match the measured layout, type, color, spacing, responsive behavior, and interactions; do not copy source marketing prose, logos, customer marks, photos, screenshots, or videos.
-- Use original ORIVON wording and CSS-rendered product demonstrations. Do not present invented customer proof, pricing, API behavior, roles, or legal terms as facts.
-- The contact mailto destination needs ORIVON confirmation before production launch. Pricing, company facts, job openings, API claims, and legal content need ORIVON-approved source material.
+- Use original ORVION wording and CSS-rendered product demonstrations. Do not present invented customer proof, pricing, API behavior, roles, or legal terms as facts.
+- The contact mailto destination needs ORVION confirmation before production launch. Pricing, company facts, job openings, API claims, and legal content need ORVION-approved source material.
 - A React Router route structure is appropriate if the approved scope includes multiple first-party pages. External product/docs services should remain links unless separately commissioned.

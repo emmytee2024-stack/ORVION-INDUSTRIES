@@ -1,10 +1,10 @@
 {
-  "short_name": "ORIVON",
-  "name": "ORIVON INDUSTRIES",
+  "short_name": "ORVION",
+  "name": "ORVION INDUSTRIES",
   "description": "Modern industrial technology for manufacturing teams.",
   "icons": [
     {
-      "src": "orivon-mark.svg",
+      "src": "orvion-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

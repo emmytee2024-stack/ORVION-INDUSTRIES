@@ -14,13 +14,13 @@ const developerLinks = [
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [developersOpen, setDevelopersOpen] = useState(false);
-  const [theme, setTheme] = useState(() => window.localStorage.getItem('orivon-theme') || 'dark');
+  const [theme, setTheme] = useState(() => window.localStorage.getItem('orvion-theme') || 'dark');
   const location = useLocation();
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;
-    window.localStorage.setItem('orivon-theme', theme);
+    window.localStorage.setItem('orvion-theme', theme);
   }, [theme]);
 
   useEffect(() => {

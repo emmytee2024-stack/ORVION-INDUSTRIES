@@ -35,7 +35,7 @@ function NotFoundPage() {
     <section className="not-found-page">
       <div className="container">
         <span className="eyebrow"><i />404 · PAGE NOT FOUND</span>
-        <h1>This page isn&apos;t part of the current ORIVON site.</h1>
+        <h1>This page isn&apos;t part of the current ORVION site.</h1>
         <Link className="button button-primary" to={ROUTES.home}>Return to the homepage</Link>
       </div>
     </section>

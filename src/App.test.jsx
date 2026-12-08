@@ -2,12 +2,12 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import App from './App';
 import { EXTERNAL_LINKS, ROUTES } from './config/siteLinks';
 
-test('renders the ORIVON landing page and primary messaging', () => {
+test('renders the ORVION landing page and primary messaging', () => {
   const { container } = render(<App />);
 
-  expect(screen.getAllByRole('link', { name: 'ORIVON Industries home' })).toHaveLength(2);
+  expect(screen.getAllByRole('link', { name: 'ORVION Industries home' })).toHaveLength(2);
   expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/build hardware at the speed of innovation/i);
-  expect(screen.getByText(/ORIVON INDUSTRIES brings ERP, MRP, MES and QMS together in one powerful manufacturing platform/i)).toBeInTheDocument();
+  expect(screen.getByText(/ORVION INDUSTRIES brings ERP, MRP, MES and QMS together in one powerful manufacturing platform/i)).toBeInTheDocument();
   expect(screen.getByText(/Deploy in our cloud, your cloud or on-premises/i)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /five systems/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /run production with real-time operational data/i })).toBeInTheDocument();
@@ -67,7 +67,7 @@ test('switches the API operation and code-language example', () => {
 test('renders all requested routes and keeps contact actions honest while the inbox is pending', () => {
   const previousPath = window.location.pathname;
   const routeCases = [
-    [ROUTES.signup, /Create your\s*ORIVON workspace/i],
+    [ROUTES.signup, /Create your\s*ORVION workspace/i],
     [ROUTES.contact, /Let's talk about\s*how your team works/i],
     [ROUTES.apiDocs, /API documentation\s*is being prepared/i],
     [ROUTES.mcpDocs, /MCP documentation\s*is being prepared/i],
@@ -100,8 +100,8 @@ test('uses provided social URLs and omits the unconfigured X link', () => {
     EXTERNAL_LINKS.social.github,
   ]);
   expect(socialLinks.map((link) => link.getAttribute('aria-label'))).toEqual([
-    'LinkedIn — ORIVON Industries',
-    'GitHub — ORIVON Industries',
+    'LinkedIn — ORVION Industries',
+    'GitHub — ORVION Industries',
   ]);
   expect(socialLinks.every((link) => link.target === '_blank' && link.rel.includes('noopener') && link.rel.includes('noreferrer'))).toBe(true);
   expect(socialLinks.every((link) => link.querySelector('svg'))).toBe(true);

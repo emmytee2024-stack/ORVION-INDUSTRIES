@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        orivon: {
+        orvion: {
           paper: '#070e0d',
           ink: '#f3f5f2',
           accent: '#26f7bc',

@@ -19,10 +19,10 @@ export const ROUTES = Object.freeze({
   top: '/#top',
   developerAreas: '/developers#areas',
   sales: '/sales',
-  brandAssets: '/orivon-mark.svg',
+  brandAssets: '/orvion-mark.svg',
 });
 
-const officialHomepage = 'https://orivonindustries.com';
+const officialHomepage = 'https://orvionindustries.com';
 
 export const EXTERNAL_LINKS = Object.freeze({
   website: officialHomepage,

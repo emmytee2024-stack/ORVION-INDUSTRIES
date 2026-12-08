@@ -1,8 +1,8 @@
-# ORIVON Industries Website Recreation
+# ORVION Industries Website Recreation
 
 ## Approved scope
 
-- Use Carbon's public site as a visual/structural reference, while keeping ORIVON branding, original copy, and original CSS/React product visuals.
+- Use Carbon's public site as a visual/structural reference, while keeping ORVION branding, original copy, and original CSS/React product visuals.
 - Implement the core routes: Home, About, Pricing, Self-hosted, Developers, and Contact/Sales.
 - Preserve the reference's dark industrial SaaS style, mint accent, display typography, responsive behavior, navigation, and restrained motion.
 - Do not reuse Carbon's marks, customer proof, screenshots, or verbatim marketing copy. Avoid unverified prices, API guarantees, company claims, and social links.
@@ -10,11 +10,11 @@
 ## Work plan
 
 - [x] Inspect the reference pages and record its design system in `tasks/reference-design-system.md`.
-- [x] Confirm route scope and original ORIVON content with the user.
+- [x] Confirm route scope and original ORVION content with the user.
 - [x] Integrate the homepage and core page routes using React Router.
 - [x] Add responsive shared navigation, animated developer menu, mobile menu, and persisted light/dark theme control.
 - [x] Implement the core pages, working pricing tabs, FAQs, contact form UI, and reusable CSS/React product previews.
-- [x] Update brand spelling, package identity, metadata, manifest, and mark asset to ORIVON.
+- [x] Update brand spelling, package identity, metadata, manifest, and mark asset to ORVION.
 - [x] Keep integration and dashboard previews explicitly illustrative rather than presenting unsupported APIs or live data.
 - [x] Run final build/tests and verify responsive layouts and route interactions.
 
@@ -30,7 +30,7 @@ Status: supplied homepage content and pending-information handling have been imp
 
 ## Requested content refresh
 
-- [x] Update the homepage copy and section order to reflect all supplied content in original ORIVON wording rather than Carbon's verbatim marketing copy.
+- [x] Update the homepage copy and section order to reflect all supplied content in original ORVION wording rather than Carbon's verbatim marketing copy.
 - [x] Add the ten-stage Engineering-to-Accounting flow and revised configure-to-order, execution, quality, multi-entity, and self-hosted sections.
 - [x] Expand the product suite to ERP, MRP, MES, QMS, and CMMS, including ERP capabilities.
 - [x] Build an interactive API operation/language example and grouped textual integration lists, without copying third-party marks.

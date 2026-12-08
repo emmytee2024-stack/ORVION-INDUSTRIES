@@ -76,9 +76,9 @@ export function AboutPage() {
   return (
     <>
       <PageIntro
-        eyebrow="ABOUT ORIVON INDUSTRIES"
+        eyebrow="ABOUT ORVION INDUSTRIES"
         title={<>Built around the work<br />of making things.</>}
-        description="ORIVON brings the moving parts of manufacturing into one clear operating picture — from product definition to production and quality."
+        description="ORVION brings the moving parts of manufacturing into one clear operating picture — from product definition to production and quality."
         actions={<Link className="button button-primary" to={ROUTES.contact}>Meet the platform <ArrowUpRight size={15} /></Link>}
       />
       <section className="page-section about-section">
@@ -89,7 +89,7 @@ export function AboutPage() {
           </Reveal>
           <Reveal className="about-copy" delay={0.08}>
             <p>Manufacturing work crosses teams, tools and physical spaces. When each handoff starts from a different version of the truth, small gaps become costly delays.</p>
-            <p>ORIVON is designed to keep product, material, production and quality context together, so people can make informed decisions while the work is still moving.</p>
+            <p>ORVION is designed to keep product, material, production and quality context together, so people can make informed decisions while the work is still moving.</p>
           </Reveal>
         </div>
       </section>
@@ -113,7 +113,7 @@ export function AboutPage() {
         </div>
       </section>
       <PageCta
-        eyebrow="ORIVON INDUSTRIES"
+        eyebrow="ORVION INDUSTRIES"
         title="Bring the whole operation into view."
         description="Explore how one connected manufacturing system could fit your team's work."
       />
@@ -169,14 +169,14 @@ export function PricingPage() {
                   <div className="pricing-card-top"><span>{tag}</span><Icon size={18} strokeWidth={1.5} /></div>
                   <h3>{title}</h3>
                   <p>Let's map the capabilities and deployment approach to the needs of your team.</p>
-                  <div className="pricing-contact">Discuss with ORIVON</div>
+                  <div className="pricing-contact">Discuss with ORVION</div>
                   <ul>{details.map((detail) => <li key={detail}><Check size={13} />{detail}</li>)}</ul>
                   <Link className="button button-secondary" to={ROUTES.contact}>Start a conversation <ArrowUpRight size={14} /></Link>
                 </article>
               </Reveal>
             ))}
           </div>
-          <p className="pricing-note">Pricing and deployment details are discussed directly with the ORIVON team.</p>
+          <p className="pricing-note">Pricing and deployment details are discussed directly with the ORVION team.</p>
         </div>
       </section>
       <PageCta
@@ -190,7 +190,7 @@ export function PricingPage() {
 
 const selfHostFaqs = [
   {
-    question: 'Can ORIVON be deployed in a private environment?',
+    question: 'Can ORVION be deployed in a private environment?',
     answer: 'Deployment requirements vary by organization. Share your environment and data needs with our team so we can discuss a suitable approach.',
   },
   {
@@ -206,8 +206,8 @@ const selfHostFaqs = [
 function DeploymentDiagram() {
   return (
     <div className="deployment-diagram" aria-label="Illustrative manufacturing system deployment diagram">
-      <div className="deployment-diagram-head"><span>ORIVON / DEPLOYMENT MODEL</span><span><i /> ILLUSTRATIVE</span></div>
-      <div className="deployment-core"><Network size={20} /><strong>ORIVON WORKSPACE</strong><small>Shared manufacturing context</small></div>
+      <div className="deployment-diagram-head"><span>ORVION / DEPLOYMENT MODEL</span><span><i /> ILLUSTRATIVE</span></div>
+      <div className="deployment-core"><Network size={20} /><strong>ORVION WORKSPACE</strong><small>Shared manufacturing context</small></div>
       <div className="deployment-branches" aria-hidden="true"><span /><span /><span /></div>
       <div className="deployment-nodes">
         <div><Factory size={17} /><strong>FACILITIES</strong><small>Teams and work centres</small></div>
@@ -225,7 +225,7 @@ export function SelfHostedPage() {
       <PageIntro
         eyebrow="DEPLOYMENT · CONTROL"
         title={<>Your operation.<br />Your environment.</>}
-        description="Keep deployment decisions connected to the way your teams build, inspect and move product. Explore requirements with ORIVON before choosing an approach."
+        description="Keep deployment decisions connected to the way your teams build, inspect and move product. Explore requirements with ORVION before choosing an approach."
         actions={
           <>
             <Link className="button button-primary" to={ROUTES.contact}>Discuss deployment <ArrowUpRight size={15} /></Link>
@@ -303,7 +303,7 @@ export function DevelopersPage() {
       <PageIntro
         eyebrow="DEVELOPERS · INTEGRATIONS"
         title={<>Build around the<br />work of manufacturing.</>}
-        description="A connected product is easier to extend when workflows, data and ownership are designed together. Explore integration requirements with the ORIVON team."
+        description="A connected product is easier to extend when workflows, data and ownership are designed together. Explore integration requirements with the ORVION team."
         actions={<Link className="button button-primary" to={ROUTES.contact}>Discuss an integration <ArrowUpRight size={15} /></Link>}
       />
       <section className="page-section developer-section">
@@ -314,7 +314,7 @@ export function DevelopersPage() {
           </Reveal>
           <Reveal className="developer-intro-copy" delay={0.08}>
             <p>Every manufacturing team has a different mix of design tools, business systems and shop-floor workflows. Start by identifying the records, events and people that need to stay connected.</p>
-            <p>ORIVON can help map those handoffs into an integration plan that fits your operation.</p>
+            <p>ORVION can help map those handoffs into an integration plan that fits your operation.</p>
           </Reveal>
         </div>
       </section>
@@ -353,7 +353,7 @@ export function DevelopersPage() {
           <div id="mcp-reference" className="mcp-reference-card">
             <span className="eyebrow"><i />MODEL CONTEXT PROTOCOL</span>
             <h3>Connect compatible assistants through MCP.</h3>
-            <p>Use the ORIVON MCP interface to make approved manufacturing operations available to supported AI applications.</p>
+            <p>Use the ORVION MCP interface to make approved manufacturing operations available to supported AI applications.</p>
           </div>
         </div>
       </section>
@@ -392,11 +392,11 @@ export function ContactPage() {
   return (
     <>
       <PageIntro
-        eyebrow="CONTACT · ORIVON INDUSTRIES"
+        eyebrow="CONTACT · ORVION INDUSTRIES"
         title={<>Let's talk about<br />how your team works.</>}
         description={contactEmail
           ? 'Tell us a little about your manufacturing operation and what you want to improve. Your email app will open with the message ready to send.'
-          : "Contact options are being finalized while ORIVON's official contact inbox is confirmed."}
+          : "Contact options are being finalized while ORVION's official contact inbox is confirmed."}
       />
       <section className="page-section contact-page-section">
         <div className="container contact-page-grid">
@@ -451,9 +451,9 @@ function RoutePlaceholderPage({ eyebrow, title, description, actions, note }) {
 export function SignupPage() {
   return (
     <RoutePlaceholderPage
-      eyebrow="ORIVON · SIGN UP"
-      title={<>Create your<br />ORIVON workspace.</>}
-      description="Self-service signup is not available yet. Contact ORIVON to discuss your workspace and deployment requirements."
+      eyebrow="ORVION · SIGN UP"
+      title={<>Create your<br />ORVION workspace.</>}
+      description="Self-service signup is not available yet. Contact ORVION to discuss your workspace and deployment requirements."
       actions={<Link className="button button-primary" to={ROUTES.contact}>Contact Sales <ArrowUpRight size={15} /></Link>}
       note="Workspace creation will be available here once signup is ready."
     />
@@ -477,7 +477,7 @@ export function McpDocsPage() {
     <RoutePlaceholderPage
       eyebrow="DEVELOPERS · MCP"
       title={<>MCP documentation<br />is being prepared.</>}
-      description="The ORIVON MCP documentation is not available yet. Contact the team to discuss supported AI integrations."
+      description="The ORVION MCP documentation is not available yet. Contact the team to discuss supported AI integrations."
       actions={<Link className="button button-primary" to={ROUTES.contact}>Discuss an integration <ArrowUpRight size={15} /></Link>}
       note="Setup instructions and supported MCP operations will be published here."
     />

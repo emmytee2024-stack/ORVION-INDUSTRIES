@@ -216,7 +216,7 @@ function DashboardMockup({ variant = 'overview' }) {
     >
       <div className="window-chrome">
         <div className="window-dots" aria-hidden="true"><i /><i /><i /></div>
-        <div className="window-location"><span>app.orivon.example</span><span>/ {isOverview ? 'overview' : variant === 'bom' ? 'engineering / products' : variant === 'inventory' ? 'inventory / materials' : variant === 'production' ? 'production / work-orders' : 'quality / traceability'}</span></div>
+        <div className="window-location"><span>app.orvion.example</span><span>/ {isOverview ? 'overview' : variant === 'bom' ? 'engineering / products' : variant === 'inventory' ? 'inventory / materials' : variant === 'production' ? 'production / work-orders' : 'quality / traceability'}</span></div>
         <div className="window-user"><span>ACME</span><i>AL</i></div>
       </div>
       {isOverview ? (

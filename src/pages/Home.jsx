@@ -30,7 +30,7 @@ function Home() {
               <br className="desktop-break" /> speed of <span>innovation.</span>
             </h1>
             <p className="hero-description">
-              ORIVON INDUSTRIES brings ERP, MRP, MES and QMS together in one
+              ORVION INDUSTRIES brings ERP, MRP, MES and QMS together in one
               powerful manufacturing platform. Plan materials, manage
               production, maintain quality and monitor actual costs from a
               single connected system.
@@ -60,7 +60,7 @@ function Home() {
       <FeatureSection
         eyebrow="CONFIGURE TO ORDER"
         title="Generate every configuration from predefined rules."
-        description="Define your product parameters once and let ORIVON automatically generate the appropriate Bill of Materials, production routing and estimated pricing for every valid product configuration."
+        description="Define your product parameters once and let ORVION automatically generate the appropriate Bill of Materials, production routing and estimated pricing for every valid product configuration."
         bullets={[
           'Rule-based BOM and routing generation.',
           'Revision management with effective dates.',
