@@ -1,0 +1,17 @@
+{
+  "short_name": "ORIVON",
+  "name": "ORIVON INDUSTRIES",
+  "description": "Modern industrial technology for manufacturing teams.",
+  "icons": [
+    {
+      "src": "orivon-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#070e0d",
+  "background_color": "#070e0d"
+}
