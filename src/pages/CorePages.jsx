@@ -176,7 +176,7 @@ export function PricingPage() {
               </Reveal>
             ))}
           </div>
-          <p className="pricing-note">Pricing and deployment details are discussed directly with the ORVION team. Cloud trial scope, included facilities and self-hosted support terms should be confirmed before rollout.</p>
+          <p className="pricing-note">Pricing and deployment details are discussed directly with the ORVION team.</p>
         </div>
       </section>
       <PageCta
@@ -453,7 +453,7 @@ export function SignupPage() {
     <RoutePlaceholderPage
       eyebrow="ORVION · SIGN UP"
       title={<>Create your<br />ORVION workspace.</>}
-      description="Self-service signup is not available yet. A 30-day trial scope will be confirmed for your team, including included workflows, facilities and support."
+      description="Self-service signup is not available yet. Contact ORVION to discuss your workspace and deployment requirements."
       actions={<Link className="button button-primary" to={ROUTES.contact}>Contact Sales <ArrowUpRight size={15} /></Link>}
       note="Workspace creation will be available here once signup is ready."
     />

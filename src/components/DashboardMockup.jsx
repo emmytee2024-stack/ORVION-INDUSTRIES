@@ -134,7 +134,6 @@ function BomsContent() {
         <div><span><i className="part-dot slate" /> Fastener kit, M4</span><span>FK-M4-06</span><span>4 ea</span><b>In stock</b></div>
       </div>
       <div className="bom-footnote"><span><Layers3 size={14} /> 3 levels · 24 components</span><span>Cost roll-up complete <Check size={13} /></span></div>
-      <div className="bom-exception"><strong>MRP signal</strong><span>RR-0018 fell below reorder point; a replenishment review is suggested.</span></div>
     </div>
   );
 }
@@ -193,7 +192,6 @@ function TraceabilityContent() {
       <div className="trace-timeline">
         <div className="trace-event"><span className="trace-check"><Check size={12} /></span><div><strong>Material received and verified</strong><span>Heat lot HT-2741 · Mill certificate attached</span></div><time>OCT 17 · 09:42</time></div>
         <div className="trace-event"><span className="trace-check"><Check size={12} /></span><div><strong>Machining completed</strong><span>WO-24108 · CNC Cell 02 · M. Chen</span></div><time>OCT 20 · 14:16</time></div>
-        <div className="trace-event"><span className="trace-check"><ShieldCheck size={12} /></span><div><strong>Nonconformance resolved</strong><span>NCR-2041 · one dimensional deviation contained and dispositioned</span></div><time>OCT 21 · 09:32</time></div>
         <div className="trace-event"><span className="trace-check"><Check size={12} /></span><div><strong>Inspection passed</strong><span>3 critical dimensions within tolerance</span></div><time>OCT 21 · 10:08</time></div>
         <div className="trace-event next"><span className="trace-check"><ArrowUpRight size={12} /></span><div><strong>Final assembly</strong><span>Assembly 01 · Scheduled for 11:30</span></div><time>NEXT</time></div>
       </div>
