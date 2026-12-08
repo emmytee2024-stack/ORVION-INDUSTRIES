@@ -26,14 +26,13 @@ function Home() {
           </Link>
           <Reveal>
             <h1 id="hero-title">
-              Build hardware at the
-              <br className="desktop-break" /> speed of <span>innovation.</span>
+              One manufacturing platform.
+              <br className="desktop-break" /> From <span>engineering to accounting.</span>
             </h1>
             <p className="hero-description">
-              ORVION INDUSTRIES brings ERP, MRP, MES and QMS together in one
-              powerful manufacturing platform. Plan materials, manage
-              production, maintain quality and monitor actual costs from a
-              single connected system.
+              Replace fragmented ERP, MRP, MES, QMS and CMMS workflows with one
+              connected database. ORVION keeps engineering, planning,
+              production, quality and cost in sync.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" to={ROUTES.signup}>

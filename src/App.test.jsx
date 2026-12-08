@@ -6,8 +6,8 @@ test('renders the ORVION landing page and primary messaging', () => {
   const { container } = render(<App />);
 
   expect(screen.getAllByRole('link', { name: 'ORVION Industries home' })).toHaveLength(2);
-  expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/build hardware at the speed of innovation/i);
-  expect(screen.getByText(/ORVION INDUSTRIES brings ERP, MRP, MES and QMS together in one powerful manufacturing platform/i)).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/one manufacturing platform.*from engineering to accounting/i);
+  expect(screen.getByText(/replace fragmented ERP, MRP, MES, QMS and CMMS workflows/i)).toBeInTheDocument();
   expect(screen.getByText(/Deploy in our cloud, your cloud or on-premises/i)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /five systems/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /run production with real-time operational data/i })).toBeInTheDocument();

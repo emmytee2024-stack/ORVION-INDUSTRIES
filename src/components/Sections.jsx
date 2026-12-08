@@ -58,13 +58,13 @@ const suiteItems = [
 ];
 
 const integrationGroups = [
-  { title: 'CAD and Engineering', items: ['Onshape', 'SolidWorks'] },
-  { title: 'AI and Productivity', items: ['Claude', 'ChatGPT', 'Cursor', 'Perplexity'] },
-  { title: 'Project Management', items: ['Linear', 'Jira'] },
-  { title: 'Accounting and Finance', items: ['Xero', 'QuickBooks', 'Sage Intacct'] },
-  { title: 'Payments', items: ['Stripe', 'Ramp'] },
-  { title: 'Inventory and Hardware', items: ['Zebra', 'Brother', 'Epson', 'Dymo'] },
-  { title: 'Communication and Automation', items: ['Slack', 'Paperless Parts', 'Resend', 'Okta', 'Microsoft Entra'] },
+  { title: 'CAD and Engineering', items: ['Onshape', 'SolidWorks'], mode: 'API / native data exchange' },
+  { title: 'AI and Productivity', items: ['Claude', 'ChatGPT', 'Cursor', 'Perplexity'], mode: 'MCP tool integration' },
+  { title: 'Project Management', items: ['Linear', 'Jira'], mode: 'Webhook / API' },
+  { title: 'Accounting and Finance', items: ['Xero', 'QuickBooks', 'Sage Intacct'], mode: 'API synchronization' },
+  { title: 'Payments', items: ['Stripe', 'Ramp'], mode: 'Webhook / API' },
+  { title: 'Inventory and Hardware', items: ['Zebra', 'Brother', 'Epson', 'Dymo'], mode: 'Device / label integration' },
+  { title: 'Communication and Automation', items: ['Slack', 'Paperless Parts', 'Resend', 'Okta', 'Microsoft Entra'], mode: 'Webhook / identity' },
 ];
 
 const socialLinks = [
@@ -125,7 +125,12 @@ export function TrustSection() {
         <Reveal className="trust-heading">
           <span className="eyebrow"><i />ORVION INDUSTRIES</span>
           <h2>A connected view of manufacturing work.</h2>
-          <p>Bring engineering, planning, production, quality and business processes into one manufacturing platform.</p>
+          <p>Bring engineering, planning, production, quality and business processes into one manufacturing platform with one shared source of operational truth.</p>
+          <div className="trust-metrics" aria-label="Platform overview">
+            <div><strong>10</strong><span>Connected stages</span></div>
+            <div><strong>5</strong><span>Integrated systems</span></div>
+            <div><strong>1</strong><span>Shared database</span></div>
+          </div>
         </Reveal>
         <Reveal className="trust-quote trust-statement">
           <span className="trust-quote-mark" aria-hidden="true"><QuoteMarkIcon /></span>
@@ -271,9 +276,9 @@ export function InfrastructureSection() {
 
 const selfHostedFeatures = [
   {
-    label: 'CMMC · ITAR',
-    title: 'Keep regulated data within your infrastructure.',
-    detail: "Deploy within your private cloud, on-premises environment or isolated infrastructure. Maintain control over sensitive manufacturing information and your organization's data boundaries.",
+    label: 'REGULATED WORKLOADS',
+    title: 'Design your controlled deployment.',
+    detail: "Support CMMC- and ITAR-oriented workflows by keeping approved data within your private cloud or on-premises infrastructure. ORVION provides deployment support; certification status must be confirmed for your environment.",
     icon: ShieldCheck,
   },
   {
@@ -283,9 +288,9 @@ const selfHostedFeatures = [
     icon: Database,
   },
   {
-    label: 'OPEN SOURCE',
-    title: 'Inspect and extend your platform.',
-    detail: "Access the underlying code, review its implementation and customize the platform to accommodate your organization's manufacturing requirements.",
+    label: 'CONFIGURATION',
+    title: 'Adapt the platform to your operation.',
+    detail: "Use documented APIs and deployment boundaries to connect approved manufacturing data, extend workflows and align the platform with your network, backup and retention requirements.",
     icon: Code2,
   },
 ];
@@ -335,12 +340,18 @@ const apiLanguages = ['TypeScript', 'Python', 'Go', 'cURL', 'MCP'];
 
 function getApiExample(language, operation) {
   const operationValue = JSON.stringify(operation);
+  const request = operation === 'sales.insertQuote'
+    ? '{\n  "customerId": "CUST-1842",\n  "partNumber": "SH-1000-C",\n  "quantity": 50,\n  "requestedDate": "2026-01-30"\n}'
+    : operation === 'production.scheduleJob'
+      ? '{\n  "jobId": "WO-24108",\n  "workCenterId": "CNC-CELL-02",\n  "startDate": "2026-01-22T08:00:00Z"\n}'
+      : '{\n  "operation": "' + operation + '",\n  "payload": {}\n}';
+  const response = '{\n  "success": true,\n  "recordId": "' + (operation.startsWith('production') ? 'WO-24108' : 'QT-1842') + '"\n}';
   const examples = {
-    TypeScript: `const operation = ${operationValue};\nconst payload = { /* documented fields */ };`,
-    Python: `operation = ${operationValue}\npayload = { # documented fields }`,
-    Go: `operation := ${operationValue}\npayload := map[string]any{} // documented fields`,
-    'cURL': `# API operation: ${operation}\n# Use the documented endpoint, authentication and payload.`,
-    MCP: `Operation: ${operation}\nInput: fields defined by the operation schema`,
+    TypeScript: `const result = await orvion.operations.call({ operation: ${operationValue}, payload });\n// response: ${response.replace(/\n/g, ' ')}`,
+    Python: `response = orvion.call(\n  operation=${operationValue},\n  payload=${request.replace(/"/g, "'").replace('{\n', '{').replace('\n}', '}')}\n)`,
+    Go: `payload := []byte(\`${request}\`)\noperation := ${operationValue}\n// POST /v1/operations/execute\n// ${response.replace(/\n/g, ' ')}`,
+    'cURL': `curl -X POST https://api.example/v1/operations/execute \\\n  -H "Authorization: Bearer $ORVION_API_KEY" \\\n  -d '${request.replace(/\n/g, '')}'`,
+    MCP: `Tool: execute_operation\nOperation: ${operation}\nInput:\n${request}`,
   };
   return examples[language];
 }
@@ -424,10 +435,11 @@ export function IntegrationsSection() {
           />
         </Reveal>
         <div className="integration-directory">
-          {integrationGroups.map(({ title, items }, index) => (
+          {integrationGroups.map(({ title, items, mode }, index) => (
             <Reveal key={title} delay={index * 0.035}>
               <section className="integration-directory-group" aria-labelledby={`integration-group-${index}`}>
                 <h3 id={`integration-group-${index}`}><span>0{index + 1}</span>{title}</h3>
+                <p className="integration-directory-mode">{mode}</p>
                 <div className="integration-directory-list">
                   {items.map((item) => <span className="integration-directory-item" key={item}>{item}</span>)}
                 </div>
@@ -450,6 +462,7 @@ export function ContactSection() {
           <span className="eyebrow eyebrow-light"><i />30-DAY TRIAL · NO SALES CALL</span>
           <h2>Ship faster than your competitors can quote.</h2>
           <p>Create your ORVION workspace, import your manufacturing data and connect your existing tools. Choose a managed cloud environment or deploy the platform on infrastructure you control.</p>
+          <p className="contact-pricing-summary">Cloud and self-hosted plans are scoped by facilities, entities and operational requirements. <Link to={ROUTES.pricing}>View deployment options <ArrowUpRight size={12} /></Link></p>
         </Reveal>
         <Reveal className="contact-actions" delay={0.1}>
           <Link className="button button-contact" to={ROUTES.signup}>
