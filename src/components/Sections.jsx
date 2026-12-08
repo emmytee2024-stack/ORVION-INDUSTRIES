@@ -475,13 +475,13 @@ export function Footer() {
         <div className="footer-main">
           <div className="footer-brand-block">
             <Brand />
-            <p>ORVION INDUSTRIES</p>
+            <p>ORIVON INDUSTRIES</p>
           </div>
           <div className="footer-column">
             <span>SOCIAL</span>
             <div className="footer-social-links">
               {socialLinks.map(({ label, href, Icon }) => (
-                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label} — ORVION INDUSTRIES`} title={`${label} — opens in a new tab`}>
+                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label} — ORIVON Industries`} title={`${label} — opens in a new tab`}>
                   <Icon size={15} strokeWidth={1.7} aria-hidden="true" />
                 </a>
               ))}
@@ -508,7 +508,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} ORVION INDUSTRIES. ALL RIGHTS RESERVED.</span>
+          <span>© {new Date().getFullYear()} ORIVON INDUSTRIES. ALL RIGHTS RESERVED.</span>
           <span className="footer-location"><i /> System Status: Operational</span>
           <Link to={ROUTES.top}>BACK TO TOP <ArrowUpRight size={12} /></Link>
         </div>
